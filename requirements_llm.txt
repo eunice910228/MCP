@@ -1,0 +1,7 @@
+openai
+anthropic
+python-dotenv
+fastmcp
+mcp
+flask
+uvicorn
